@@ -1,0 +1,228 @@
+{
+  "KEYFRAMES": {
+    "camera": {
+      "groups": []
+    },
+    "enabled": false,
+    "layers": {
+      "Alcaldias_CDMX_5e7bdd53_33fa_4211_b330_2892f82e3014": {
+        "enabled": true,
+        "groups": []
+      },
+      "CurvasMaestras_100m_57b0fd5f_2c08_40bc_b0f5_85aa1d409791": {
+        "enabled": true,
+        "groups": []
+      },
+      "CurvasOrdinarias_20m_e702a0d8_8ce8_4531_9a6c_f911c70b4100": {
+        "enabled": true,
+        "groups": []
+      },
+      "DEM_CDMX_6264a82a_7304_4b50_a6d3_8d6ccaa1239b": {
+        "enabled": true,
+        "groups": []
+      },
+      "DEM_CDMX_hill_11675ec7_345c_4d7e_b3e2_b91742261450": {
+        "enabled": true,
+        "groups": []
+      },
+      "Elevaciones_CDMX_49b6308d_e04d_4d4a_8ba8_9d7c255f2bc6": {
+        "enabled": true,
+        "groups": []
+      },
+      "Estatal_CDMX_3854dabe_42b3_4c0c_a43f_086a79b2ebff": {
+        "enabled": true,
+        "groups": []
+      },
+      "Lago1519_CDMX_f2d9ee5e_8883_46f0_9af1_03e279d63cde": {
+        "enabled": true,
+        "groups": []
+      },
+      "RedHidro_CDMX_ca45d4a7_fd89_44be_8800_26bf43b3a27b": {
+        "enabled": true,
+        "groups": []
+      },
+      "TiposVegetacion_CDMX_e122c9ca_e28e_48c1_aeae_6d5c9dcc4037": {
+        "enabled": true,
+        "groups": []
+      },
+      "fp:2fb42a02": {
+        "enabled": true,
+        "groups": []
+      }
+    },
+    "repeat": false,
+    "startOnLoad": false
+  },
+  "LAYERS": [
+    {
+      "geomType": 3,
+      "layerId": "Lago1519_CDMX_f2d9ee5e_8883_46f0_9af1_03e279d63cde",
+      "name": "Lago1519_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 1,
+      "layerId": "Elevaciones_CDMX_49b6308d_e04d_4d4a_8ba8_9d7c255f2bc6",
+      "name": "Elevaciones_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "Estatal_CDMX_3854dabe_42b3_4c0c_a43f_086a79b2ebff",
+      "name": "Estatal_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "Alcaldias_CDMX_5e7bdd53_33fa_4211_b330_2892f82e3014",
+      "name": "Alcaldias_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 2,
+      "layerId": "CurvasMaestras_100m_57b0fd5f_2c08_40bc_b0f5_85aa1d409791",
+      "name": "CurvasMaestras_100m",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 2,
+      "layerId": "CurvasOrdinarias_20m_e702a0d8_8ce8_4531_9a6c_f911c70b4100",
+      "name": "CurvasOrdinarias_20m",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 3,
+      "layerId": "TiposVegetacion_CDMX_e122c9ca_e28e_48c1_aeae_6d5c9dcc4037",
+      "name": "TiposVegetacion_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 2,
+      "layerId": "RedHidro_CDMX_ca45d4a7_fd89_44be_8800_26bf43b3a27b",
+      "name": "RedHidro_CDMX",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "DEM_CDMX_6264a82a_7304_4b50_a6d3_8d6ccaa1239b",
+      "name": "DEM_CDMX",
+      "properties": {
+        "checkBox_Clickable": true,
+        "checkBox_Clip": false,
+        "checkBox_Frame": false,
+        "checkBox_Sides": false,
+        "checkBox_Tiles": false,
+        "checkBox_Visible": true,
+        "checkBox_Wireframe": false,
+        "colorButton_Edge": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "colorButton_Side": [
+          204,
+          187,
+          170,
+          255
+        ],
+        "colorButton_Wireframe": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "comboBox_ClipLayer": "Lago1519_CDMX_f2d9ee5e_8883_46f0_9af1_03e279d63cde",
+        "horizontalSlider_DEMSize": 6,
+        "lineEdit_Bottom": "0",
+        "lineEdit_Name": "",
+        "materials": [
+          {
+            "id": "6bbccabe",
+            "name": "map (canvas)",
+            "properties": {
+              "checkBox_Shading": true,
+              "checkBox_TransparentBackground": false,
+              "comboBox_TextureSize": "1024",
+              "radioButton_PNG": true,
+              "spinBox_Opacity": 100
+            },
+            "type": 0
+          }
+        ],
+        "mtlId": "6bbccabe",
+        "spinBox_Roughening": 1,
+        "spinBox_Size": 3
+      },
+      "visible": true
+    },
+    {
+      "geomType": 0,
+      "layerId": "DEM_CDMX_hill_11675ec7_345c_4d7e_b3e2_b91742261450",
+      "name": "DEM_CDMX_hill",
+      "properties": {},
+      "visible": false
+    },
+    {
+      "geomType": 0,
+      "layerId": "fp:2fb42a02",
+      "name": "Flat Plane",
+      "properties": {},
+      "visible": false
+    }
+  ],
+  "OPT": {
+    "localMode": true,
+    "viewpoint": {
+      "lookAt": {
+        "x": 41483.186089989074,
+        "y": 31746.351589987622,
+        "z": 0.0
+      },
+      "pos": {
+        "x": 41483.186089989074,
+        "y": -40925.00613198032,
+        "z": 72671.35772196794
+      }
+    }
+  },
+  "OutputFilename": "C:/Users/E/Desktop/Curso CentroGeo/26 Diseño MapaWeb\\index.html",
+  "SCENE": {
+    "checkBox_FixAspectRatio": true,
+    "checkBox_Outline": false,
+    "colorButton_Color": [
+      0,
+      0,
+      0,
+      255
+    ],
+    "colorButton_Fog": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "comboBox_MaterialType": 0,
+    "comboBox_xyShift": true,
+    "groupBox_Fog": false,
+    "lineEdit_CenterX": "41483.186089989074",
+    "lineEdit_CenterY": "31746.351589987622",
+    "lineEdit_Height": "72671.35772196794",
+    "lineEdit_Rotation": "0",
+    "lineEdit_Width": "72671.35772196794",
+    "lineEdit_zFactor": "3",
+    "radioButton_Color": true,
+    "slider_Fog": 41
+  },
+  "Template": "3DViewer.html",
+  "Title": "MapaBase_WEB",
+  "Version": 20800
+}
